@@ -4,5 +4,7 @@
 
 * [User Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/how-to-use-DailyPulse)
 ## the project Structure
-[the project design](https://ibb.co/bPPXZd)
+* [the project design](https://ibb.co/bPPXZd)
+* [Backend Developer manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/backenddeveloper)
+* [FrontEnd Developer manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/frontenddeveloper)
 
