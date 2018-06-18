@@ -19,3 +19,7 @@ to run the project you need to setUp the completable JDK :
 4.  Choose File->Open and then from the root file Choose DailyPulseMe/BackEnd-2
 5. A message under the tool bar should appear saying "Project SDK is not defined" 4.5 click on : setup SDK -> configure... -> + -> JDK . And then add the path from 2 and click ok -> ok.
 6. Now you can right-click DailyPulseApp.java and click run. The back-end project is now running.
+
+this was the configurations  of the project .
+now you can look to the user controller its the way the we comminacate with the front End .
+you can look to the classed and theres everything is easy to understand .
