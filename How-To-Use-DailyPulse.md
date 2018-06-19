@@ -1,4 +1,4 @@
-# **how to Use DailyPulseMe ?**
+# How To Use DailyPulseMe ?
 the link of the WebSite is : [https://dailypulse.azurewebsites.net/](https://dailypulse.azurewebsites.net/)
 ## Configurations
 1. first of all you have to register to our website manually and after that to log-in or just enter via google.
