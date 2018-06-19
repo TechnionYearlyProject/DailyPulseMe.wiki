@@ -26,7 +26,15 @@ an tutorial to configure the xiaomi band
 ## Usage
 ### After you have configured your data you can start using the website
 * you can go to the calendar Tab there you can see all the events in the month you choose with NLP analaysis that classifies the type of the event .
+![cal](https://user-images.githubusercontent.com/33095175/41609540-ae589a3a-73f3-11e8-97b1-2e3089f73734.PNG)
+![events](https://user-images.githubusercontent.com/33095175/41609632-f51ed0b0-73f3-11e8-86ed-7f689c7de18b.PNG)
 * click on the Graphs there you can watch all your events with our analysis of the events.
+![cl](https://user-images.githubusercontent.com/33095175/41609707-1f6d3dc0-73f4-11e8-934f-84a45d966c62.PNG)
+double click on the events in red ( like in the photo)
+![doub](https://user-images.githubusercontent.com/33095175/41609865-6c4e052a-73f4-11e8-9020-ace27151d8e9.PNG)
+And here is you data
+![n](https://user-images.githubusercontent.com/33095175/41609710-21864dfe-73f4-11e8-9634-ad3869d9b2cc.PNG)
+
 * you can change your configurations with click on the settings and also you can subscribe to our weekly reminder to visit our website for your health.
 
 
