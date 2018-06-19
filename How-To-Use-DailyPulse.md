@@ -15,8 +15,13 @@ after you have signed up you need to log in
 an tutorial to configure the xiaomi band 
 [xiaomi band synchronization turoial](http://help.mibandtools.com/knowledge_base/topics/google-fit-synchronization)
 
-3. after the log-in page you will be redirected to wizard page that there you can configure your google and outlook calendars and the fitbit watch if you have one
-
+3. after the log-in page you will be redirected to wizard page that there you can configure your google and outlook calendars and the fitbit watch if you have one ( if you have signed up by google you will be ridirected to the second step)
+## Google Account
+![google](https://user-images.githubusercontent.com/33095175/41609347-3f47d55c-73f3-11e8-961f-a844f4c6e27a.PNG)
+## Microsoft Account
+![microsoft](https://user-images.githubusercontent.com/33095175/41609357-44c4b63a-73f3-11e8-9ce4-e8cebe8b58e7.PNG)
+## Fitbit Account
+![fitbit](https://user-images.githubusercontent.com/33095175/41609378-50ec1232-73f3-11e8-96fe-4ee9ee781891.PNG)
 
 ## Usage
 ### After you have configured your data you can start using the website
