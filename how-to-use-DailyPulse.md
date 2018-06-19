@@ -1,9 +1,22 @@
 # **how to Use DailyPulseMe ?**
 the link of the WebSite is : [https://dailypulse.azurewebsites.net/](https://dailypulse.azurewebsites.net/)
 ## Configurations
-1. first of all you have to register to our website manually and after that to log-in or just enter via google
-2. you have to configure the xiaomi band ( or any other fitWatch that work with google fit) to synchronize with the google fit
+1. first of all you have to register to our website manually and after that to log-in or just enter via google.
+* ## Manual SignUp
+![manual SignUp](https://user-images.githubusercontent.com/33095175/41595823-d6d32476-73d0-11e8-828d-c3d3c6075192.PNG)
+![signupsecond](https://user-images.githubusercontent.com/33095175/41596091-d3751004-73d1-11e8-91e1-43f9627471e8.PNG)
+after you have signed up you need to log in 
+![logIn](https://user-images.githubusercontent.com/33095175/41596103-dce0ab8a-73d1-11e8-87bc-384ab8753336.PNG)
+* ## SignUp by google
+![googleClick](https://user-images.githubusercontent.com/33095175/41596423-ff055368-73d2-11e8-87ee-721bdb7c1d3b.PNG)
+![google](https://user-images.githubusercontent.com/33095175/41596468-24a93756-73d3-11e8-8387-a6b667a2fe1a.PNG)
+
+2. you have to configure the xiaomi band ( or any other fitWatch that work with google fit) to synchronize with the google fit.
+an tutorial to configure the xiaomi band 
+[xiaomi band synchronization turoial](http://help.mibandtools.com/knowledge_base/topics/google-fit-synchronization)
+
 3. after the log-in page you will be redirected to wizard page that there you can configure your google and outlook calendars and the fitbit watch if you have one
+
 
 ## Usage
 ### After you have configured your data you can start using the website
