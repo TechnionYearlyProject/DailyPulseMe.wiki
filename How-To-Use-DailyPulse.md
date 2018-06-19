@@ -36,6 +36,16 @@ And here is you data
 ![graph Look](https://user-images.githubusercontent.com/33095175/41610030-c91cd1f0-73f4-11e8-9855-35f387aecd84.PNG)
 
 * you can change your configurations with click on the settings and also you can subscribe to our weekly reminder to visit our website for your health.
+![settingsclick](https://user-images.githubusercontent.com/33095175/41610761-b4490a12-73f6-11e8-9fba-4a7e93625efd.PNG)
+you can subscribe to get emails from us to remind you enter to our website(its recommended)
+![sub](https://user-images.githubusercontent.com/33095175/41610363-ae860a72-73f5-11e8-826e-e8c1b86dc31e.PNG)
+and also you can unsubscribe ( its not recommended for you)
+![unsub](https://user-images.githubusercontent.com/33095175/41610372-b1d87174-73f5-11e8-957e-e23ed9f78f02.PNG)
+you can change your password and if you have signed up by google you can setup a password for you and enter via email
+![change](https://user-images.githubusercontent.com/33095175/41610793-cd4529f6-73f6-11e8-9897-494b456bd657.PNG)
+and also you can change/add gmail or microsoft Calendar or the fitbit account
+![change](https://user-images.githubusercontent.com/33095175/41610800-cfea96aa-73f6-11e8-8a84-02a835b8c859.PNG)
+
 
 
 
