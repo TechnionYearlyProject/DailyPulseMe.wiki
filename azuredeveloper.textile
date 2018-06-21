@@ -1,7 +1,0 @@
-## Azure time triggered function for sending weekly emails:
-We used Azure's functions to send weekly emails to our subscribed users, using time triggered functions allows us to send emails to our subscribers automatically once a week at a certain time of our choice.
-# - Accessing the time triggered function:
-1- Go to https://portal.azure.com/ and log in with your username and password after you have received access from our team.
-2- On the main page of the portal, click on "All services" from the list on the right (shown in the red circle)
-3- Click on "Function Apps" from the pop up list (shown in the purple circle)
-![](C:\Users\rober\Desktop\stamdelete.png)
