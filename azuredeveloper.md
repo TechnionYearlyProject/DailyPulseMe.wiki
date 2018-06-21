@@ -1,1 +1,0 @@
-Azure time triggered function for sending weekly emails:
