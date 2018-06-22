@@ -9,5 +9,6 @@
 * [cloning Into Our Github Project](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/githubCloning)
 * [Backend Developer manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/backenddeveloper)
 * [FrontEnd Developer manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/frontenddeveloper)
-* [Azure Developer Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Azure-Developer-Guide)
+* [Azure Web Deploymentt Developer Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Azure-Developer-Guide)
+* [Azure time triggered function developer manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Azure-Developer)
 * [Testing Process](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Testing-Process)
