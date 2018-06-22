@@ -28,4 +28,18 @@
 ![](https://user-images.githubusercontent.com/33042263/41788734-51a3cefe-7655-11e8-8551-64dfdaaf5fb2.png) 
 ***
 
-### How to deploy front-end code to web app: 
+### How to deploy front-end code to a web app:
+
+ * Go to the project main directory, run cmd, and run "npm run build". 
+  
+![](https://user-images.githubusercontent.com/33042263/41791137-865af07a-765d-11e8-8e1e-77e20c4fee0d.png)
+
+* A dist folder is created, this folder contains a deploy-able version of the project. 
+
+![](https://user-images.githubusercontent.com/33042263/41791207-c1fbbdd0-765d-11e8-8e77-40c057a4649a.png) 
+
+* We deployed the front-end project using Visual Studio, after downloading visual studio, all you need to do is to choose "deploy to web App" and choose the dist folder that was created earlier: 
+
+![](https://user-images.githubusercontent.com/33042263/41791281-fd0f84ce-765d-11e8-8860-249ce569f1ae.png)
+
+Wait until you get the message "Deployment completed" press the link, and you'll see that everything is set and running as expected.
