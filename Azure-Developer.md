@@ -27,6 +27,6 @@ To enable, disable or delete the function go to **Manage** (shown in the red cir
 
 ### Creating a new trigger function:
 To add a new trigger function, click on the **+** button next to the **Functions** button (shown in the red circle).
-Then chose the type of function trigger you would like to use and continue the process depending on which trigger you chose.
+Choose the type of function trigger you would like to use then continue the process depending on which trigger you chose.
 
 ![photo5](https://user-images.githubusercontent.com/33088990/41772918-10bbbafa-7623-11e8-89d6-8ba43ef6437a.png)
