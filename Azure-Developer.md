@@ -21,6 +21,6 @@ To integrate how often the function is going to run, go to **Integrate** shown i
 ![photo3](https://user-images.githubusercontent.com/33088990/41772580-d7cc882e-7621-11e8-8b88-0990b95af34e.png)
 
 ### Enable or disable function:
-To enable, disable or delete the function go to **Manage** (shown in the red circle) and then you can find those settings (shown in the purple circle).
+To enable, disable or delete the function go to **Manage** (shown in the red circle) and there you can find those settings (shown in the purple circle).
 
 ![photo4](https://user-images.githubusercontent.com/33088990/41772581-d7f2d678-7621-11e8-9465-3574668101c1.png)
