@@ -1,4 +1,3 @@
-# Azure guide
 ###  Azure services we used: 
  * App Services- for running front-end code and back-end code server-less without managing virtual machines and other resources. ([About Serverless computing ](https://en.wikipedia.org/wiki/Serverless_computing))
 
