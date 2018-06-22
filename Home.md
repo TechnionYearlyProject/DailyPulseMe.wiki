@@ -1,4 +1,6 @@
-# Welcome to DailyPulseMe Wiki
+Welcome to DailyPulseMe wiki!
+
+Here you will find both, User and Developer manual
 
 * [DailyPulseMe Introduction](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/DailyPulse-Introduction)
 
