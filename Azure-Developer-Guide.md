@@ -42,4 +42,4 @@
 
 ![](https://user-images.githubusercontent.com/33042263/41791281-fd0f84ce-765d-11e8-8860-249ce569f1ae.png)
 
-Wait until you get the message "Deployment completed" press the link, and you'll see that everything is set and running as expected.
+Sign in to your account, choose subscription group as before Wait until you get the message "Deployment completed" press the link, and you'll see that everything is set and running as expected.
