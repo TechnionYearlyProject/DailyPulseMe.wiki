@@ -9,3 +9,4 @@
 * [Backend Developer manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/backenddeveloper)
 * [FrontEnd Developer manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/frontenddeveloper)
 * [Azure Developer Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/azuredeveloper)
+* [Testing Process](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Testing-Process)
