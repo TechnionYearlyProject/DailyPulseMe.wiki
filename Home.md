@@ -2,6 +2,7 @@ Welcome to DailyPulseMe wiki!
 
 Here you will find both, User and Developer manual
 
+## Getting Started
 * [DailyPulseMe Introduction](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/DailyPulse-Introduction)
 
 * [User Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/how-to-use-DailyPulse)
