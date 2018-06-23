@@ -1,4 +1,16 @@
-# How To Use DailyPulse
+## What DailyPulseMe gives you as a user 
+- Sign up to our website and become DailyPulseMe member.
+- We did not forget to offer you an Easy way to Sign Up via your Google account
+- Supporting various fitness bands. so you can connect via your favorite band. And for sure you have the option to change your band.
+- Connecting to your Calendar!, by one Click we will get on your Google Calendar events!. That not the only thing!, you can also connect to your Outlook Calendar too, we will show for you All your events from different Calendars by DailyPulseMe extraordinary Calendar.
+- Accurate analysis and recommendations based on deep researches, 
+-DailyPulseMe provides different Ways to Show your Data.
+-Subscribing to DailyPulseMe and get a weekly Email from us to stay uptodate.
+- DaiyPulseMe give the user his privcy and the insentive security in order to trust us  
+
+
+
+## How To Use DailyPulse
 The link to our website is [https://dailypulse.azurewebsites.net/](https://dailypulse.azurewebsites.net/).
 
 ## Configurations
