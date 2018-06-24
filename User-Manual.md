@@ -58,7 +58,7 @@ We need access to your Google or/and Microsoft calendars to get your events.
 You also need to configure the Xiaomi band (or any other fitWatch that work with Google fit) to synchronize with the Google Fit so we can have access to your heart rate data via your Google account (whether it's the one you used to sign up or added it later using the wizard).
 A tutorial to configure the Xiaomi band can be found [here](http://help.mibandtools.com/knowledge_base/topics/google-fit-synchronization).
 
-Note that if you signed up via Google you will be redirected to the second step on your first log in.
+Note that if you signed up via Google, we will collect your heart rate data and events from that account so you won't be redirected to the wizard on your first sign in. To see how to configure other accounts refer to the settings tab manual bellow.
 
 Again, for each step in the wizard as shown below, you need to log in (by clicking on the blue buttons - it will open a pop-up where you need to sign-in to the desired account) if you haven't already and give us access on the promoted page.
 After you log-in in the pop-up window, it will automatically close and you will be able to continue to the next wizard step.
