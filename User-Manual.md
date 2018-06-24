@@ -59,7 +59,9 @@ After you log-in in the pop-up window, it will automaticly close and you will be
 
 ## Using our services
 
-After finishing with configuring your accounts via the wizard you can use our services as intended.
+After finishing with configuring your accounts via the wizard you and from now on when you visit our website you will be presented with our homepage, welcoming you and giving you a short overall explanation of our website's structure and the features we offer.
+
+![Welcome](https://user-images.githubusercontent.com/33088990/41818224-e7dc881c-77b2-11e8-820c-9d37140dff09.png)
 
 ### The Calendar tab
 By clicking on the **Calendar** tab on the upper right corner of our website, you will be presented with our calendar.
