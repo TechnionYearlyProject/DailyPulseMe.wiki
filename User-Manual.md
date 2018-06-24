@@ -48,6 +48,7 @@ A tutorial to configure the Xiaomi band can be found [here](http://help.mibandto
 Note that if you signed up via Google you will be redirected to the second step on your first log in.
 
 Again, for each step in the wizard as shown below, you need to log in (by clicking on the blue buttons - it will open a pop-up where you need to sign-in to the desired account) if you haven't already and give us access on the promoted page.
+After you log-in in the pop-up window, it will automaticly close and you will be able to continue to the next wizard step.
 
 ### Google Account
 ![google](https://user-images.githubusercontent.com/27859515/41817109-2bbe030a-779d-11e8-92e5-d8ef1435b890.png)
@@ -113,5 +114,6 @@ If you have signed up via Google you can set up a password for your account and 
 
 If you have made any mistakes while configuring your account using the wizard or you simply want to update your
 Microsoft Calendar or Fitbit fitness band account you can also do it here.
+You need to click on the desired button (just like in the wizard).
 
 ![change](https://user-images.githubusercontent.com/27859515/41817952-8c759f4a-77ad-11e8-91b5-bceb3ced3f9a.png)
