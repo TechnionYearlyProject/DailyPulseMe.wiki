@@ -6,11 +6,11 @@ You can sign up using an email and a password of your choice or via your Google 
 All the configurations needed for you to start using our services are offered in an elegant and easy to perform way using our wizard upon signing up. 
 
 We support every fitness band that can be connected to Google Fit so you can connect via your favorite band.
-On top of that, we support the Fitbit band as well. But you still need to connect to Google before setting up your fitbit band.
+On top of that, we support the Fitbit band as well. But you still need to connect to Google before setting up your Fitbit band.
 
-We need access to your google account so we can collect your heart rate data and your events.
+We need access to your Google account so we can collect your heart rate data and your events.
 You can also connect to your Microsoft account so we can extract your events from it too.
-We also offer you the option to connect a different FitBit band account and a different Mircrosoft account at anytime.
+We also offer you the option to connect a different FitBit band account and a different Microsoft account at any time.
 
 Events will be collected from your calendars automatically and displayed in our spectacular calendar on our website.
 
