@@ -7,7 +7,7 @@ Here you will find both, User and Developer manual
 
 
 ## User Manual
-* [User Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/how-to-use-DailyPulse)
+* [User Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/User-Manual)
 
 
 
