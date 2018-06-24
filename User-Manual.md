@@ -48,7 +48,7 @@ A tutorial to configure the Xiaomi band can be found [here](http://help.mibandto
 Note that if you signed up via Google you will be redirected to the second step on your first log in.
 
 Again, for each step in the wizard as shown below, you need to log in (by clicking on the blue buttons - it will open a pop-up where you need to sign-in to the desired account) if you haven't already and give us access on the promoted page.
-After you log-in in the pop-up window, it will automaticly close and you will be able to continue to the next wizard step.
+After you log-in in the pop-up window, it will automatically close and you will be able to continue to the next wizard step.
 
 ### Google Account
 ![google](https://user-images.githubusercontent.com/27859515/41817109-2bbe030a-779d-11e8-92e5-d8ef1435b890.png)
