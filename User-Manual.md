@@ -79,36 +79,38 @@ There you can find all of your events that we extracted from your Google or/and 
 Each line in the graph represents an event, the hight of each line indicates your average heart rate during that event.
 If you hover over a line in the graph with your mouse you can see a short summary of that event.
 
-![hover](https://user-images.githubusercontent.com/27859515/41817841-844277a0-77ab-11e8-8d89-80355bd13985.png)
+![hover](https://user-images.githubusercontent.com/27859515/41817854-c9ebbb18-77ab-11e8-8b3e-36c014b014cb.png)
 
 By clicking on an event, you will be redirected to the event's pulse graph.
 Hover over any point to see the exact heart rate average of that time.
 
-![image](https://user-images.githubusercontent.com/33088990/41793792-e270eccc-7665-11e8-8855-427d7fb3a13f.png)
+![image](https://user-images.githubusercontent.com/27859515/41817858-e89e6c7c-77ab-11e8-993d-baa7fb71883f.png)
 
 ### The HRV graph page
-By clicking on the HRV link in the calendar, you will be redirected to the HRV graph. At the top of the page you can see our HRV analysis of your stats. Hover over any point to see the exact HRV value of that time. The higher the value the more it indicates on stress in the activity. 
+By clicking on 'HRV Analysis & Graph' in the calendar on rest typed events, you will be redirected to the HRV graph. At the top of the page you can see our HRV analysis of your stats. Hover over any point to see the exact HRV value of that time. The higher the value the more it indicates on stress in the activity. 
 More information about HRV can be found [here](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/HRV)
+![hrvgraph](https://user-images.githubusercontent.com/27859515/41817882-6994d6f4-77ac-11e8-9ebf-e5e16b958980.png)
 
 ### The Settings tab
 By clicking on the **Settings** tab just right of the **Calendar** tab, you will be presented with our configurations.
 
-![settingsclick](https://user-images.githubusercontent.com/33095175/41610761-b4490a12-73f6-11e8-9fba-4a7e93625efd.PNG)
+![settingsclick](https://user-images.githubusercontent.com/27859515/41817906-d7c0e190-77ac-11e8-88f8-b9ed8032f5be.png)
 
 By default, you will be subscribed to our weekly emails. This way you will receive weekly reminders to live a healthier life and visit our website to see how you have been doing!
 But if you decide you want to unsubscribe, all you need to do is click the unsubscribe button as shown below. 
 
-![unsub](https://user-images.githubusercontent.com/33095175/41610372-b1d87174-73f5-11e8-957e-e23ed9f78f02.PNG)
+![unsub](https://user-images.githubusercontent.com/27859515/41817928-3d21543e-77ad-11e8-9e0f-48ecacb1e1cd.png)
 
 To resubscribe click on the subscribe button and that's it!
 
-![sub](https://user-images.githubusercontent.com/33095175/41610363-ae860a72-73f5-11e8-826e-e8c1b86dc31e.PNG)
+![sub](https://user-images.githubusercontent.com/27859515/41817930-4faa75e0-77ad-11e8-80d3-171e41949eae.png)
 
 On the settings tab, you can also change your password.
 If you have signed up via Google you can set up a password for your account and then log in using your Gmail and your new password.
 
-![change](https://user-images.githubusercontent.com/33095175/41610793-cd4529f6-73f6-11e8-9897-494b456bd657.PNG)
+![change](https://user-images.githubusercontent.com/27859515/41817945-6c14e292-77ad-11e8-98c9-0fba5f876d1a.png)
 
-If you have made any mistakes while configuring your account using the wizard or you simply want to update your Gmail, Microsoft or Fitbit account you can also do it here
+If you have made any mistakes while configuring your account using the wizard or you simply want to update your
+Microsoft Calendar or Fitbit fitness band account you can also do it here.
 
-![change](https://user-images.githubusercontent.com/33095175/41610800-cfea96aa-73f6-11e8-8a84-02a835b8c859.PNG)
+![change](https://user-images.githubusercontent.com/27859515/41817952-8c759f4a-77ad-11e8-91b5-bceb3ced3f9a.png)
