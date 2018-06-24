@@ -87,7 +87,7 @@ Hover over any point to see the exact heart rate average of that time.
 ![image](https://user-images.githubusercontent.com/33088990/41793792-e270eccc-7665-11e8-8855-427d7fb3a13f.png)
 
 ### The HRV graph page
-By clicking on the HRV link in the calendar, you will be redirected to the HRV graph. At the top of the page you can see our HRV analysis of your stats. Hover over any point to see the exact HRV value of that time.
+By clicking on the HRV link in the calendar, you will be redirected to the HRV graph. At the top of the page you can see our HRV analysis of your stats. Hover over any point to see the exact HRV value of that time. The higher the value the more it indicates on stress in the activity. 
 More information about HRV can be found [here](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/HRV)
 
 ### The Settings tab
