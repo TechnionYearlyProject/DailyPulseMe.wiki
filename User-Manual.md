@@ -132,3 +132,5 @@ Microsoft Calendar or Fitbit fitness band account you can also do it here.
 You need to click on the desired button (just like in the wizard).
 
 ![change](https://user-images.githubusercontent.com/27859515/41817952-8c759f4a-77ad-11e8-91b5-bceb3ced3f9a.png)
+
+To log out from our website, just click the **Logout** button on the right top corner.
