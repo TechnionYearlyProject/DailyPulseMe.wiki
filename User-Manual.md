@@ -95,6 +95,7 @@ More information about HRV can be found [here](https://github.com/TechnionYearly
 By clicking on the **Settings** tab just right of the **Calendar** tab, you will be presented with our configurations.
 
 ![settingsclick](https://user-images.githubusercontent.com/27859515/41817906-d7c0e190-77ac-11e8-88f8-b9ed8032f5be.png)
+![default](https://user-images.githubusercontent.com/27859515/41817957-a40d20c4-77ad-11e8-95be-ff92223976cd.png)
 
 By default, you will be subscribed to our weekly emails. This way you will receive weekly reminders to live a healthier life and visit our website to see how you have been doing!
 But if you decide you want to unsubscribe, all you need to do is click the unsubscribe button as shown below. 
