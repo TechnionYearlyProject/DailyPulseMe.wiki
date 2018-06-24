@@ -19,21 +19,21 @@ You can do that manually or via Google
 * ### Manual SignUp
 To register manually click on **create an account** as shown below and you'll be redirected to the registering page.
 
-![manual sign up](https://user-images.githubusercontent.com/33088990/41792081-4d49fe36-7660-11e8-988a-57bc35dfa43a.png)
+![manual sign up](https://user-images.githubusercontent.com/27859515/41817037-dcc656ea-779b-11e8-89cf-4ba4a8415330.png)
 
 Here you need to fill the presented fields with your information and then click on **sign up** and you'll be redirected to the log-in page.
 Be sure to use your real email to keep being reminded to live a healthy life!
 
-![manual sign up 2](https://user-images.githubusercontent.com/33088990/41792205-b3a2b312-7660-11e8-9cc8-655d1fd4f777.png)
+![manual sign up 2](https://user-images.githubusercontent.com/27859515/41817044-01ba1752-779c-11e8-8fbe-864e972c8bd2.png)
 
 One the log-in page, put in your email and password that you chose when signing up on the previous step and then click **sign in**.
 
-![log in](https://user-images.githubusercontent.com/33088990/41792526-ce5d2dee-7661-11e8-8b21-39a79e14e417.png)
+![log in](https://user-images.githubusercontent.com/27859515/41817058-3c13ac4c-779c-11e8-9909-5bffd0bfd81b.png)
 
 * ### Sign up via Google
 To register via Google, on the homepage click on the green button that says Google as shown below.
 
-![google button](https://user-images.githubusercontent.com/33088990/41792680-55d2a768-7662-11e8-9177-04f061de92ae.png)
+![google button](https://user-images.githubusercontent.com/27859515/41817097-da6992d0-779c-11e8-8a23-5070faea39ab.png)
 
 Then you need to log in to your Google if you haven't already, and you'll be redirected to giving us access to the information we need from you.
 
@@ -50,11 +50,11 @@ Note that if you signed up via Google you will be redirected to the second step 
 Again, for each step in the wizard as shown below, you need to log in if you haven't already and give us access on the promoted page.
 
 ### Google Account
-![google](https://user-images.githubusercontent.com/33095175/41609347-3f47d55c-73f3-11e8-961f-a844f4c6e27a.PNG)
+![google](https://user-images.githubusercontent.com/27859515/41817109-2bbe030a-779d-11e8-92e5-d8ef1435b890.png)
 ### Microsoft Account
-![microsoft](https://user-images.githubusercontent.com/33095175/41609357-44c4b63a-73f3-11e8-9ce4-e8cebe8b58e7.PNG)
+![microsoft](https://user-images.githubusercontent.com/27859515/41817115-3eec4c02-779d-11e8-83b0-f23ecca52fcb.png)
 ### Fitbit Account
-![fitbit](https://user-images.githubusercontent.com/33095175/41609378-50ec1232-73f3-11e8-96fe-4ee9ee781891.PNG)
+![fitbit](https://user-images.githubusercontent.com/27859515/41817121-510ae11e-779d-11e8-97f8-aebce6d00fa9.png)
 
 ## Using our services
 
