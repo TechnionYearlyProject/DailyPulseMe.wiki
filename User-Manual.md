@@ -63,23 +63,23 @@ After finishing with configuring your accounts via the wizard you can use our se
 ### The Calendar tab
 By clicking on the **Calendar** tab on the upper right corner of our website, you will be presented with our calendar.
 
-![calendar click](https://user-images.githubusercontent.com/33095175/41609540-ae589a3a-73f3-11e8-97b1-2e3089f73734.PNG)
+![calendar click](https://user-images.githubusercontent.com/27859515/41817491-9f0498c2-77a4-11e8-8ef1-8a5426cf5c7b.png)
 
 Here you can see all the events that we extracted from your Google or/and Microsoft account.
 For every event with heart rate data, you can see our NLP analysis that also classify the type of the event using keywords from the event name.
 
-![events](https://user-images.githubusercontent.com/33095175/41609632-f51ed0b0-73f3-11e8-86ed-7f689c7de18b.PNG)
+![events](https://user-images.githubusercontent.com/27859515/41817472-5f6201c8-77a4-11e8-8527-64818f4e5e1a.png)
 
 ### The Graphs tab
 By clicking on the **Graphs** tab just left of the **Calendar** tab, you will be redirected to your events graph.
 
-![graphclick](https://user-images.githubusercontent.com/33095175/41609707-1f6d3dc0-73f4-11e8-934f-84a45d966c62.PNG)
+![graphclick](https://user-images.githubusercontent.com/27859515/41817844-99f980c0-77ab-11e8-9580-96604f785875.png)
 
 There you can find all of your events that we extracted from your Google or/and Microsoft account with our analysis represented in a graph.
 Each line in the graph represents an event, the hight of each line indicates your average heart rate during that event.
 If you hover over a line in the graph with your mouse you can see a short summary of that event.
 
-![hover](https://user-images.githubusercontent.com/33088990/41793751-be599d66-7665-11e8-89bb-0f67b3171acd.png)
+![hover](https://user-images.githubusercontent.com/27859515/41817841-844277a0-77ab-11e8-8d89-80355bd13985.png)
 
 By clicking on an event, you will be redirected to the event's pulse graph.
 Hover over any point to see the exact heart rate average of that time.
