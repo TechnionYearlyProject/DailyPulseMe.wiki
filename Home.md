@@ -21,20 +21,20 @@ Here you will find both, User and Developer manual
 ---
 
 #### GitHub
-* [cloning Into Our Github Project](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/githubCloning)
+* [Cloning Our Github Project](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Working-with-Github)
 
 -------------------
 #### Backend Developer
-* [Backend Developer manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/backenddeveloper)
+* [Backend Developer Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Backend-Developer-manual)
 
 --------
 #### Frontend Developer
-* [FrontEnd Developer manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/frontenddeveloper)
+* [FrontEnd Developer Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/FrontEnd-Developer-Manual)
 
 ----
 #### Azure
-* [Azure Web Deploymentt Developer Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Azure-Developer-Guide)
-* [Azure time triggered function developer manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Azure-Developer)
+* [Azure Web Deployment Developer Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Azure-Developer-Guide)
+* [Azure Time Triggered Function Developer Manual](https://github.com/TechnionYearlyProject/DailyPulseMe/wiki/Azure-Developer)
 
 ----
 #### Testing
