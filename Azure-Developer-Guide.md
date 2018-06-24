@@ -12,7 +12,7 @@
 ### How to deploy back-end code to our web app: 
 
  * First you should get permissions from our subscription group admin.
- * Install Azure ToolKit for IntelliJ [from here.](https://plugins.jetbrains.com/plugin/8053-azure-toolkit-for-intellij)(or any IDE you use, here we will explain how to deploy project using IntelliJ).   
+ * Install Azure ToolKit for IntelliJ [from here](https://plugins.jetbrains.com/plugin/8053-azure-toolkit-for-intellij)(or any IDE you use, here we will explain how to deploy project using IntelliJ).   
  * Open IntelliJ, right click on your project directory, choose Azure -> Run on Web App.
     * ![](https://user-images.githubusercontent.com/33042263/41787903-83ce9c4a-7652-11e8-945e-cacf161ba9ce.png)
  * Sign in to your account, choose subscribtion group: 
