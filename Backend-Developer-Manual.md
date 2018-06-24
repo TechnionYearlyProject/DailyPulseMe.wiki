@@ -24,6 +24,6 @@ this was the configurations  of the project .
 now you can look to the user controller its the way the we comminacate with the front End .
 you can look to the classed and theres everything is easy to understand .
 ## Running the NLP with the project
-1. download https://github.com/eyaler/word2vec-slim.
-2. change NLP.py script to open the model file according to your path in step 1.
-3. change NLP.java path to open NLP.py according to your machine.
+1. Download https://github.com/eyaler/word2vec-slim.
+2. Change NLP.py script to open the model file according to your path in step 1.
+3. Change NLP.java path to open NLP.py according to your machine.
