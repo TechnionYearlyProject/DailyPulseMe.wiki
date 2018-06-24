@@ -1,13 +1,26 @@
-## What DailyPulseMe gives you as a user 
-- Sign up to our website and become DailyPulseMe member.
-- We did not forget to offer you an Easy way to Sign Up via your Google account
-- Supporting various fitness bands. so you can connect via your favorite band. And for sure you have the option to change your band.
-- Connecting to your Calendar!, by one Click we will get on your Google Calendar events!. That not the only thing!, you can also connect to your Outlook Calendar too, we will show for you All your events from different Calendars by DailyPulseMe extraordinary Calendar.
-- Accurate analysis and recommendations based on deep researches, DailyPulseMe provides different Ways to Show your Data.
-- Subscribing to DailyPulseMe and get a weekly Email from us to stay uptodate.
-- DaiyPulseMe give the user his privcy and the insentive security in order to trust us  
+## What DailyPulseMe gives you as a user
+Sign up to our website and become a DailyPulseMe member now!
 
+You can sign up using an email and a password of your choice or via your Google account for easier access.
 
+All the configurations needed for you to start using our services are offered in an elegant and easy to perform way using our wizard upon signing up. 
+
+We support every fitness band that can be connected to Google Fit so you can connect via your favorite band.
+On top of that, we support the Fitbit band as well. But you still need to connect to Google before setting up your fitbit band.
+
+You need access to your google account so we can collect your heart rate data and your events.
+You can also connect to your Microsoft account so we can extract your events from it too.
+We also offer you the option to connect a different FitBit band account and a different Mircrosoft account at anytime.
+
+Events will be collected from your calendars automatically and displayed in our spectacular calendar on our website.
+
+We offer accurate analysis and recommendations based on deep researches and provide different ways to display your data for easy access, which in turn will help you decide which events were good for your health and which were not.
+
+You will also be subscribed by default to the DailyPulseMe weekly email reminders so you never forget to live a healthier life every week!
+
+**So sign up now! What are you waiting for?**
+
+***********************************************************************
 
 ## How To Use DailyPulse
 The link to our website is [https://dailypulse.azurewebsites.net/](https://dailypulse.azurewebsites.net/).
