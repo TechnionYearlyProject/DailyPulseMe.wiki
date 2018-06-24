@@ -88,7 +88,7 @@ Hover over any point to see the exact heart rate average of that time.
 
 ### The HRV graph page
 By clicking on the HRV link in the calendar, you will be redirected to the HRV graph. At the top of the page you can see our HRV analysis of your stats. Hover over any point to see the exact HRV value of that time.
-![](C:\Users\yotam\Documents\yearly project\HRV.JPG)
+
 
 ### The Settings tab
 By clicking on the **Settings** tab just right of the **Calendar** tab, you will be presented with our configurations.
